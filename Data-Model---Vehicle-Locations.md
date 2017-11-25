@@ -20,4 +20,6 @@ Keys:
     lon float,
     heading int,
 
+**Data Population**
 
+- Get all vehicles from Restbus/external API
