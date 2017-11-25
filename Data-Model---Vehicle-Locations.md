@@ -6,8 +6,11 @@
 **Cassandra Data Model**
 
 Primary: (vdate, vhour)
+
 Cluster: (vtime, rid, vid)
+
 Keys:
+
     vdate date,
     vhour smallint,
     rid ascii,
