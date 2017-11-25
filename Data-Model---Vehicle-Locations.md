@@ -5,9 +5,9 @@
 
 **Cassandra Data Model**
 
-Primary: (vdate, vhour)
+Primary key: (vdate, vhour)
 
-Cluster: (vtime, rid, vid)
+Cluster keys: (vtime, rid, vid)
 
 Keys:
 
