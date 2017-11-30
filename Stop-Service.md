@@ -12,6 +12,8 @@ Pair of Stops on same route
 
 **Cassandra Data Model**
 
+This is the stopState table, which contains the arrival and departure of a vehicle.
+
 Primary key:
 (vdate, vhour)
 
