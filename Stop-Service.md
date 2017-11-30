@@ -2,7 +2,7 @@
 
 Individual Stops
 
-- Calculate next bus time at a stop for any time
+- Calculate time since a bus was last at a stop (previous bus).
 - Calculate max/min/mean/med wait times for each route at a stop during any time interval
 
 Pair of Stops on same route
