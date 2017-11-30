@@ -30,7 +30,7 @@ Keys:
     arrival timestamp,
     departure timestamp,
 
-**Data Population**
+**Data Population** - done by Orion
 
 - For each vehicle, we use its heading and the list of stops on its route to determine its next stop.
 - If that vehicle is within a certain distance of its next stop (say, 8 metres), it's considered to have arrived. Once it's outside of that radius, it's considered to have departed.
