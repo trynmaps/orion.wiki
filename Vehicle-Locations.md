@@ -13,12 +13,13 @@ Keys:
 
     vdate date,
     vhour smallint,
-    rid ascii,
-    vid ascii,
+    rid ascii, # route ID
+    vid ascii, # vehicle ID
     vtime timestamp,
     lat float,
     lon float,
-    heading int,
+    heading int, # direction, in degrees
+    trip ascii, # trip ID this bus is part of the schedule
 
 **Data Population**
 
