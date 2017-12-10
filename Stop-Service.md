@@ -24,9 +24,10 @@ Keys:
 
     vdate date,
     vhour smallint,
-    sid ascii,
-    rid ascii,
-    vid ascii,
+    sid ascii, # stop ID
+    rid ascii, # route ID
+    vid ascii, # vehicle ID
+    tid ascii, # trip ID (based on schedule)
     arrival timestamp,
     departure timestamp,
 
