@@ -26,7 +26,7 @@ Assumptions:
 
 ## API Requirements
 
-API fulfills the client's requests by making use of `real_time_vehicles` tables from the database.
+API fulfills the client's requests by making use of `{agency}_realtime_vehicles` tables from the database.
 The vehicle locations schema can be found in Vehicle Locations - https://github.com/trynmaps/orion/wiki/Vehicle-Locations.
 
 Client Request:
@@ -54,7 +54,7 @@ LinkedVehicle: {
 3. Since the GPS coordinates are bound to have some error, we "snap" them onto the route, as defined by the route in the geoJSON. This'll be done by `routeify`, which takes in the LinkedVehicles and returns them with modified/snapped positions.
 
 4. For each LinkedVehicle, generate a LinkedVehicleSpeeds, which contains the speedEdges the client needs.
-Since the straight-line distance won't be accurate, we have to measure the distance between the coordinates based on the distance from the route. routeify will do this too (fortunately they've already been snapped to the route).
+Since the straight-line distance won't be accurate, we have to measure the distance between the coordinates based on the distance from the route. `routeify` will do this too (fortunately they've already been snapped to the route).
 ```
 LinkedVehicleSpeeds: {
   linkedVehicle: LinkedVehicle
@@ -68,7 +68,7 @@ Sidenote: this could potentially be stored in a graph database as to get really 
 
 5. Now we turn all these overlapping edges into a list of continuous edges (one for each route).
  
-5.1. We'll first do this by sorting them based on how close (along the route the startPosition is to the route's starting point. `tryn-cleanify` will do this for us. 
+5.1. We'll first do this by sorting them based on how close (along the route the startPosition is to the route's starting point. `routeify` will do this for us. 
 
 5.2. We'll then combine overlapping edges, where for any overlap between any two edges, a new edge with the average value of the two is created. `routeify` will also do this for us. 
 
