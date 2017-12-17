@@ -51,9 +51,10 @@ LinkedVehicle: {
   positions: [Position]
 }
 ```
-3. Since the GPS coordinates are bound to have some error, we "snap" them onto the route, as defined by the route in the geoJSON. This'll be done by `tryn-cleanify`, which takes in the LinkedVehicles and returns them with modified/snapped positions.
+3. Since the GPS coordinates are bound to have some error, we "snap" them onto the route, as defined by the route in the geoJSON. This'll be done by `routeify`, which takes in the LinkedVehicles and returns them with modified/snapped positions.
 
 4. For each LinkedVehicle, generate a LinkedVehicleSpeeds, which contains the speedEdges the client needs.
+Since the straight-line distance won't be accurate, we have to measure the distance between the coordinates based on the distance from the route. routeify will do this too (fortunately they've already been snapped to the route).
 ```
 LinkedVehicleSpeeds: {
   linkedVehicle: LinkedVehicle
@@ -69,11 +70,14 @@ Sidenote: this could potentially be stored in a graph database as to get really 
  
 5.1. We'll first do this by sorting them based on how close (along the route the startPosition is to the route's starting point. `tryn-cleanify` will do this for us. 
 
-5.2. We'll then combine overlapping edges, where for any overlap between any two edges, a new edge with the average value of the two is created. `tryn-cleanify` will also do this for us. 
+5.2. We'll then combine overlapping edges, where for any overlap between any two edges, a new edge with the average value of the two is created. `routeify` will also do this for us. 
 
 5.3. We could also have a gap between edges, so we "extend them" by adding in a new edge containing their average speed. This is expected to happen when the time interval is too short to see a vehicle complete its route.
 
-6. Get relative scores. We'll use `tryn-scoreify` to do this.
+6. Generate relative scores and return the speed edges.
+```
+speedEdges: [SpeedEdge]
+```
 
 
 ## Orion and DB Requirements
