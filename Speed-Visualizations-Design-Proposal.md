@@ -51,7 +51,7 @@ LinkedVehicle: {
   positions: [Position]
 }
 ```
-3. Since the GPS coordinates are bound to have some error, we "snap" them onto the route, as defined by the route in the geoJSON. This'll be done by `routeify`, which takes in the LinkedVehicles and returns them with modified/snapped positions.
+3. Since the GPS coordinates are bound to have some error, we "snap" them onto the route, as defined by the route in the geoJSON. This'll be done by `routeify` (https://github.com/trynmaps/orion/wiki/Routeify-Design-Proposal), which takes in the LinkedVehicles and returns them with modified/snapped positions.
 
 4. For each LinkedVehicle, generate a LinkedVehicleSpeeds, which contains the speedEdges the client needs.
 Since the straight-line distance won't be accurate, we have to measure the distance between the coordinates based on the distance from the route. `routeify` will do this too (fortunately they've already been snapped to the route).
