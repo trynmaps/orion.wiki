@@ -23,7 +23,6 @@ Assumptions:
 2. they're not overlapping for the same route
 3. together, they form a continuous route
 4. there's not a ridiculous number of SpeedEdges (less than 1000 per route)
-5. fails if and only if we got some kind of error
 
 ## API Requirements
 
