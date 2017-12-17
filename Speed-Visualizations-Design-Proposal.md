@@ -74,3 +74,13 @@ Sidenote: this could potentially be stored in a graph database as to get really 
 5.3. We could also have a gap between edges, so we "extend them" by adding in a new edge containing their average speed. This is expected to happen when the time interval is too short to see a vehicle complete its route.
 
 6. Get relative scores. We'll use `tryn-scoreify` to do this.
+
+
+## Orion and DB Requirements
+
+Assumptions:
+- is a bus is active on a route during a certain time interval, it appears in all the states.
+- the DB can deliver the data in a timely manner
+
+Flawed Assumptions:
+- a bus's location will update every state. (in reality, Nextbus is expected to update every 60 seconds (which it _usually_ does), as will the winner of Muni's RFP - RIP any dreams of Muni streaming data)
