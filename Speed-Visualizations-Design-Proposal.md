@@ -54,11 +54,11 @@ LinkedVehicle: {
 ```
 3. Since the GPS coordinates are bound to have some error, we "snap" them onto the route, as defined by the route in the geoJSON. This'll be done by `tryn-cleanify`, which takes in the LinkedVehicles and returns them with modified/snapped positions.
 
-4. For each LinkedVehicle, generate a LinkedVehicleEdge (each LinkedVehicleEdge contains a startVehicle and endVehicle, both of which are LinkedVehicle objects).
+4. For each LinkedVehicle, generate a LinkedVehicleSpeeds, which contains the speedEdges the client needs.
 ```
 LinkedVehicleSpeeds: {
   linkedVehicle: LinkedVehicle
-  speeds: [(startPosition: Position, endPosition: Position, speed: Number)]
+  speedEdges: [(startPosition: Position, endPosition: Position, speed: Number)]
 }
 ```
 At this point, we could just return this object, but it would violate assumptions 2-4.
@@ -68,7 +68,7 @@ Sidenote: this could potentially be stored in a graph database as to get really 
 
 5. Now we turn all these overlapping edges into a list of continuous edges (one for each route).
  
-5.1. We'll first do this by sorting them based on how close (along the route the startVehicle is to the route's starting point. `tryn-cleanify` will do this for us. 
+5.1. We'll first do this by sorting them based on how close (along the route the startPosition is to the route's starting point. `tryn-cleanify` will do this for us. 
 
 5.2. We'll then combine overlapping edges, where for any overlap between any two edges, a new edge with the average value of the two is created. `tryn-cleanify` will also do this for us. 
 
