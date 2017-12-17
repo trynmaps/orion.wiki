@@ -62,6 +62,7 @@ LinkedVehicleSpeeds: {
 }
 ```
 At this point, we could just return this object, but it would violate assumptions 2-4.
+Here's a diagram to clarify things: https://docs.google.com/drawings/d/1NA_uo9TKhdykwRYVBVygyhStvKmdPbmQH29cQAUfg8k/edit?usp=sharing
 
 Sidenote: this could potentially be stored in a graph database as to get really fast reads.
 
