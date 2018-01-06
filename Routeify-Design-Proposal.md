@@ -24,7 +24,7 @@ TODO - Describe how these functions will be used
 
 ## Integration
 
-[TDB] Routeify will be directly required by Tryn-API. Tryn-API's Readme will be updated to specify that Routeify has to be cloned in the same parent directory. It could also live in a folder inside Tryn-API.
+[TBD] Routeify will be directly required by Tryn-API. Tryn-API's Readme will be updated to specify that Routeify has to be cloned in the same parent directory. It could also live in a folder inside Tryn-API.
 
 ## Stack
 - Node.JS
