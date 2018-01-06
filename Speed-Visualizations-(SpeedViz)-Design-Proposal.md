@@ -80,6 +80,7 @@ Sidenote: this could potentially be stored in a graph database as to get really 
 speedEdges: [SpeedEdge]
 ```
 
+Stack: NodeJS, GraphQL, Cassandra
 
 ## Orion and DB Requirements
 
