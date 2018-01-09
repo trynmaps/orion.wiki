@@ -90,3 +90,6 @@ Assumptions:
 
 Flawed Assumptions:
 - a bus's location will update every state. (in reality, Nextbus is expected to update every 60 seconds (which it _usually_ does), as will the winner of Muni's RFP - RIP any dreams of Muni streaming data)
+
+## Reviewers
+(add your name with relevant comments and whether it should move forward)
