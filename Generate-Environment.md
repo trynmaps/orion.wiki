@@ -9,3 +9,4 @@ Docker seems to be a good tool to solve this.
 
 ## Reviewers
 (add your name with relevant comments and whether it should move forward)
+Ray - yeah, I think this is a good idea! I want to use Kubernetes as the deployment environment also. I'll start working on this. 
