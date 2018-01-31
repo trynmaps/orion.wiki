@@ -22,3 +22,5 @@ PointReliability {
 
 ## Tryn-React
 - Gets the arrivals - uses the heading in each vehicle to split the arrivals by direction. For simplicity, we'll cluster them into two separate sections of (N, S), (NE, SW), (E, W), or (SE, NW) - whichever results in the lowest overall difference.
+- Add ability to choose a time interval and drop a pin.
+- Add bottom pane where arrivals are shown.
