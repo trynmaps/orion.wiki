@@ -18,7 +18,7 @@ PointReliability {
 - No changes
 
 ## Tryn-API
-- many change. much processing.
+- Given the pin, go through the locations and for each one within the radius, make it into an arrival. For each vehicle ID, we take it only if compared to its previous arrivals, there's a heading difference of over 120 degrees or a time difference of over 20 minutes.
 
 ## Tryn-React
-- many change. much data.
+- Gets the arrivals - uses the heading in each vehicle to split the arrivals by direction. For simplicity, we'll cluster them into two separate sections of (N, S), (NE, SW), (E, W), or (SE, NW) - whichever results in the lowest overall difference.
