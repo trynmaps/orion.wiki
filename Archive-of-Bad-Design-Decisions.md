@@ -1,3 +1,5 @@
+What's a bad design decision? Anything that made the codebase harder to understand (maintainability) or resulted in the need for breaking changes when adding a feature (extensibility).
+
 ## Orion
 
 1. Very first version of Orion made the vehicle ID an int, which didn't make much sense. It was shortly changed to ascii - but since vid was a cluster key, it required dropping the table (and then doing a backfill, which never happened - data lost was in the last two weeks of October 2017, but it's in a zip if ever needed). https://github.com/trynmaps/orion/commit/5bf13cb68094ddb9f33d0323ef7903ddb9bbcaec
