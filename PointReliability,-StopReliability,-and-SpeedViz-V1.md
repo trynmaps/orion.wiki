@@ -12,3 +12,23 @@ This doc describes the first bare-bones iteration of SpeedViz and Reliability. T
 
 - add some of the stuff as described in SpeedViz, StopState, and PointReliability proposals.
 
+## Reliability
+
+- A stop is just a PointReliability. We then choose one of the two clusters to display based on the stop's heading. Since we can get an ordered list of stops from Nextbus, we determine the heading based on the current stop and its next stop.
+
+```
+StopReliability {
+   route: Route
+   location: Coordinate
+   arrivals: [{
+      vehicle: Vehicle
+      time: String
+   }]
+}
+```
+(same as a PointReliability object)
+
+## SpeedViz
+
+- For simplicity, we only care about the average speed between two stops. For this, we'll have to choose a direction, which will done by choosing the terminal stop (like Embarcadero / Balboa Park). We then get the StopArrivals from above, and then get the speeds by going through the stops keeping track of the VehicleIDs.
+
