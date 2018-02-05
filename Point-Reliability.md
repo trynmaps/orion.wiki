@@ -5,8 +5,8 @@ Point-Reliability is a feature where one puts a pin on the map and the reliabili
 
 ```
 PointReliability {
-   route: Route
-   location: Coordinate
+   lat: Float
+   lon: Float
    arrivals: [Route]
 }
 ```
