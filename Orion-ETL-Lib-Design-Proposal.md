@@ -21,6 +21,7 @@ As we add more features to Tryn-React, some Python scripts might prove useful, a
 1. Given agency, startTime, endTime, vehicle-IDs, and route-IDs are provided. (Tryn-Api does have this, but only for about a day at most), return all relevant vehicles (as rows from Cassandra)
 
 2. Function 1 but in a format similar to tryn-api (such that tryn-api can get by using just this function)
+
 Tools: Python, Cassandra, Kubernetes, Spark (could be delayed to Milestone 2)
 
 ## Milestone 2:
