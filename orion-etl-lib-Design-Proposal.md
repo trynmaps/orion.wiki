@@ -10,6 +10,7 @@ orion-lib intended to be used only by services running in production, like tryn-
 This library will also enable us to write standalone Python scripts intended to answer a specific question for which tryn-api isn't a suitable option, for example:
 
 - > how many hours did bus #8636 run in the past 2 months? 
+
 We could use Tryn-API, but it can only return vehicles in a time span of about a day in a few seconds. Plus the data usage would be significant. Since Tryn-API doesn't have a function for this (as it's not needed by Tryn-React), we'd need to use orion-etl-lib and run it on a devbox in the same region/network as the databases.
 - > what was the average lateness between a route 44 bus arrival at stop #1234 in the last month?
 - > what was the average time route 38 buses going outbound on Geary spend waiting at the light at Powell between afternoon peak in the past month?
