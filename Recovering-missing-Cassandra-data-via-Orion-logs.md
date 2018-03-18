@@ -5,7 +5,8 @@ early Feb - March 16 2018 - no data (except during OpenData day)
 action items:
 - MONITOR ORION
 - Make an action plan before killing any Cassandra instances
-- Why did it die - wasn’t Cassandra supposed to be available even with 1 node???
+- Why did it die - wasn’t Cassandra supposed to be available for the API even with 1 node running?
+- was two nodes not sufficient due to the consensus model? (odd # of nodes needed)
 - recover data by streaming kubectl logs OR attempt to get SFMTA/TTC AVL data
 
 Recovering Data Plan:
