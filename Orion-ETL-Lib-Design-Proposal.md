@@ -1,7 +1,7 @@
 orion-etl-lib is a Python package that allows for easy access of data fetched by Orion.
 
 Category: Data Engineering
-Tools: Python, Spark, Cassandra, Pyramid, Swagger, Kubernetes
+Tools: Python, Cassandra, Pyramid/Flask/Apollo, Spark
 
 ## Usage
 
@@ -22,13 +22,13 @@ As we add more features to Tryn-React, some Python scripts might prove useful, a
 
 2. Function 1 but in a format similar to tryn-api (such that tryn-api can get by using just this function)
 
-Tools: Python, Cassandra, Kubernetes, Spark (could be delayed to Milestone 2)
+Tools: Python, Cassandra
 
 ## Milestone 2:
 - StopReliability, SpeedViz data, Vehicles based on coordinates, ...
 
 ## Milestone 3:
 - make this an actual ETL service (orion-etl) by putting it into an API, deploying it, and using the swagger-spec, generating a clientlib (orion-etl-clientlib) that can be used in place of the to-be-deprecated orion-etl-lib.
-Tools: Pyramid, Swagger
+Tools: Pyramid/Flask/Apollo, Swagger
 
 ## Comments:
