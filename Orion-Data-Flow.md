@@ -5,4 +5,4 @@ In Orion, we'll have the following services:
 
 3. orion-${agency}-process-data - reads state each time new S3 file is made and for each vehicle a) initiates a trip (in-memory) b) updates a trip (updates it in-memory) c) completes a trip (creates a trip, and writes it to S3 in a standard format).
 
-4. orion-metrics - analyze trips and store it such that speed & reliability can be easily computed for any route segment and time interval.
+4. tryn-metrics - analyze trips and store it such that speed & reliability can be easily computed for any route segment and time interval.
