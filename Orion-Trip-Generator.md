@@ -34,3 +34,8 @@ states: [{
 }]
 ```
 (json)
+
+How it'll work:
+
+* how it'll persist state:
+- each time it goes to the next state, it dumps its state
