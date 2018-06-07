@@ -8,7 +8,7 @@ What is a trip?
 
 What is a state?
 
-- it's a snapshot with a timestamp
+- it's a snapshot of where all Muni vehicles are with a timestamp
 
 Why?
 
