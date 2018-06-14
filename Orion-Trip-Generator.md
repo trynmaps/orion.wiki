@@ -40,12 +40,12 @@ How it'll work:
 * how it'll persist state:
 - each time it goes to the next state, it dumps its state
 
-Design
+# Design
 - Read raw s3 vehicle data from s3 on first startup and create trips (unique tuple in memory)
 - Write trips to state file on disk (or s3?) on first startup
 - When new raw vehicle file is put in s3, publish sqs message which orion-trip-generator is listening for
 - orion-trip-generator consumes sqs message which triggers:
--- updating trips in memory (states array)
+* * updating trips in memory (states array)
 -- write trips that no longer exist to agency trip s3 bucket and remove them from memory
 -- add new trips to memory.
 -- write current trips state to state file
@@ -53,7 +53,7 @@ Design
 - if orion-trip-generator restarts, it gets it's state from state file
 - if state file doesn't exist it read latest raw file to get state
 
-Possible Issues
+# Possible Issues
 - If there is a lag between publishing raw files (hours?, days?) this could lead to trips that appears to have taken too long to complete. 
 - If the trip generator crashes and is restarted after hours or days, the same issue as above could occur (trips that appear to take days to complete)
 - Should we ignore writing trips that last longer than a certain period of time?
