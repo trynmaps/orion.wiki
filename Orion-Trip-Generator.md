@@ -44,7 +44,7 @@ How it'll work:
 * Read raw s3 vehicle data from s3 on first startup and create trips (unique tuple in memory)
 * Write trips to state file on disk (or s3?) on first startup
 * When new raw vehicle file is put in s3, publish sqs message which orion-trip-generator is listening for
- * * orion-trip-generator consumes sqs message which triggers:
+* orion-trip-generator consumes sqs message which triggers:
  * * updating trips in memory (states array)
  * * write trips that no longer exist to agency trip s3 bucket and remove them from memory
  * * add new trips to memory.
