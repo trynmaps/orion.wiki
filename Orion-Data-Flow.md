@@ -4,7 +4,7 @@
 
 3. orion-${agency}-process-data - reads state each time new S3 file is made and for each vehicle a) initiates a trip (in-memory) b) updates a trip (updates it in-memory) c) completes a trip (creates a trip, and writes it to S3 in a standard format).
 
-4. tryn-graph - is exactly what OpenTransit needs - simple and effective.
+4. tryn-graph
 
 a. generate time-distance graph for trips along a route (slopes are speeds and horizontal lines are dwell or traffic light waiting times) - visualizes speed & reliability. 
 
