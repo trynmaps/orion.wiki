@@ -4,7 +4,7 @@ What is a trip?
 
 - uniqueness is defined by (vehicle_id, route_id, direction_id) staying consistent with every transit state. 
 - If this tuple is different in the next state, then we end the trip. If we see a tuple that we didn't see last state, we start a new trip.
-- when a trip ends, we write it to a JSON file in S3 (`agency_id-vehicle-id_route-id_direction_id-start_time-end_time.json`, where times are in a timestamp in milliseconds). We can worry about compressing it or loading it into some databases later.
+- when a trip ends, we write it to a JSON file in S3 (`agency_id/route_id/direction_id/start_year/start_month/start_day/start_hour/vehicle_id/start_epoch_utc/end_epoch_utc.json`, where epoch is a UTC timestamp in seconds). We can worry about compressing it or loading it into some databases later.
 
 What is a state?
 
