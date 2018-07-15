@@ -1,10 +1,24 @@
-1. orion-realtime-transit-to-s3 - gets realtime transit data (via GTFS-RT and Nextbus from transit.land and restbus) and writes it to S3. Polls every 15 seconds, and writes entire response to a new file in the S3 bucket for its agency.
+Orion format for storing vehicle locations. Note that each agency has its own bucket.
+JSON formatted as such:
+```
+[{
+  vtime
+  vid
+  lat
+  lon
+  rid
+  did
+  ...other agency-specific fields (currently none)
+}]
+```
+
+1. orion-realtime-transit-to-s3 - gets realtime transit data (via GTFS-RT and Nextbus via Restbus) and writes it to S3. Polls every 15 seconds, and writes entire response to a new file in the S3 bucket for its agency. Also writes it in orion format.
 
 2. orion-avl-to-s3 - script for reading in AVL (from SFMTA) and writing it to S3 for Muni based on Nextbus format.
 
-3. orion-${agency}-process-data - reads state each time new S3 file is made and for each vehicle a) initiates a trip (in-memory) b) updates a trip (updates it in-memory) c) completes a trip (creates a trip, and writes it to S3 in a standard format).
+3. orion-trip-generator - reads orion format files and generates trip files (like Muni #1 going from Ferry Building to Church/30th). Also inserts vehicle locations corresponding to generated trips to locations-db.
 
-4. tryn-graph
+4. tryn-graph [TODO]
 
 a. generate time-distance graph for trips along a route (slopes are speeds and horizontal lines are dwell or traffic light waiting times) - visualizes speed & reliability. 
 
