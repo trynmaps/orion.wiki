@@ -1,4 +1,4 @@
-1. Trips generator
+1. Trips generator [start 1/13/19]
 2. Stops database with arrival/departure times
 3. API endpoint for stop arrival/departures+dwelling
 4. API endpoint for reliability at stops via TTC service-standards (only for <=10min routes, selected routes only)
