@@ -50,14 +50,14 @@ vehicle_id: string
 source: string ("nextbus", "avl", etc.)
 ```
 
-# Usage:
+# Usage
 
-## API:
+## API
 
 Given: requested_time, routes
 Return: trips grouped by vehicle_id with difference between time and requested_time minimized
 
-## StopReliability:
+## StopReliability
 
 Given: stop_id, routes, time interval
 Return: relevant TripStops
