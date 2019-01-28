@@ -38,6 +38,7 @@ departure: trip
 skipped: bool
 rule: int -- version of rules used to generate these from Trips
 
+(only do when it's needed - write S3 trips for now)
 Trips:
 trip_id: string
 location: coordinate
@@ -52,13 +53,14 @@ source: string ("nextbus", "avl", etc.)
 
 # Usage
 
-## API
-
-Given: requested_time, routes
-Return: trips grouped by vehicle_id with difference between time and requested_time minimized
-
 ## StopReliability
 
 Given: stop_id, routes, time interval
 Return: relevant TripStops
 Note: can only encompass one version
+
+## API
+(good enough atm - add trips to db when speed is an issue for loading in the map)
+Given: requested_time, routes
+Return: trips grouped by vehicle_id with difference between time and requested_time minimized
+
