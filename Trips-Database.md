@@ -54,13 +54,16 @@ source: string ("nextbus", "avl", etc.)
 # Usage
 
 ## StopReliability
-
+(in-progress)
 Given: stop_id, routes, time interval
 Return: relevant TripStops
 Note: can only encompass one version
 
 ## API
-(good enough atm - add trips to db when speed is an issue for loading in the map)
+(Currently not scheduled to complete)
 Given: requested_time, routes
 Return: trips grouped by vehicle_id with difference between time and requested_time minimized
 
+Trips DB:
+- cost of about $200/month (have to justify somehow)
+- reasons where it would be needed are a) used for playback (has to be fast, but client could cache 1-2 hrs) b) need live trips (ie. wait-times/slowdowns/travel-times are shown live, rather than waiting for trip to end)
